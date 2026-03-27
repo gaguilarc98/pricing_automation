@@ -1,0 +1,6 @@
+data_path: /home/jupyter-gabriel/suyana
+output_path: /home/jupyter-gabriel/suyana/drought_projects #drought_projects #drought_sc_bolivia
+dir_name: colombia_davivienda
+provider: ERA5
+field: swc
+version: ''
